@@ -1,0 +1,2 @@
+Console UI cleanup completed: removed persistent explanatory subtitles and helper paragraphs from shared Staff/Admin/Customer console headers, overview headings, Live Monitor, notification history, and the Admin e-mail setup panel. Functional labels, status indicators, controls, tooltips, validation messages, tables, and security logic are retained.
+The supplied bank-and-shield icon.png/icon.ico are used for console header branding, Qt window/taskbar icons, and the PyInstaller executable. Rebuild the EXE with build_exe.bat to refresh the embedded Windows executable icon.

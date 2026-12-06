@@ -1,0 +1,4 @@
+username,success,hour,device,ip,country
+customer1,Success,11,laptop-home,10.0.0.5,IN
+customer1,Failed,3,unknown-device,185.23.4.9,RU
+customer2,Success,15,phone-android,10.0.1.7,IN
