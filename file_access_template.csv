@@ -1,4 +1,0 @@
-username,filename,action,size_mb,sensitivity,hour
-analyst1,loans_2026.xlsx,View,1.2,Internal,10
-analyst1,customer_db_export.csv,Download,85,Restricted,23
-analyst2,report_q3.pdf,Export,4.5,Confidential,14
